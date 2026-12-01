@@ -5,7 +5,9 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="python-aidot",
-    version="0.3.59",
+    # Local build: 0.3.59 plus the receive_data timeout fix, until a release
+    # carries it. "+braystone.1" still satisfies a "python-aidot==0.3.59" pin.
+    version="0.3.59+braystone.1",
     author="aidotdev2024",
     url="https://github.com/Aidot-Development-Team/python-aidot",
     description="aidot control wifi lights",
